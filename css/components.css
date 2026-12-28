@@ -1,0 +1,82 @@
+/* =========================================
+   COMPONENTES REUTILIZABLES
+   ========================================= */
+
+/* Etiquetas superiores */
+.section-label {
+    display: inline-block;
+    color: var(--color-secondary);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* Contenido de páginas internas */
+.page-banner {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 65px 0;
+    text-align: center;
+}
+
+.page-banner h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #E5E7EB;
+}
+
+/* Tarjetas de servicios */
+.service-card {
+    background-color: var(--color-white);
+    padding: 25px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--color-secondary);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.service-card h3 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+}
+
+/* Información de precios */
+.price-card {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.price-card .price {
+    color: var(--color-secondary);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Información de contacto */
+.contact-info {
+    background-color: var(--color-white);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Botón de WhatsApp */
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.whatsapp-button:hover {
+    background-color: #1DA851;
+}

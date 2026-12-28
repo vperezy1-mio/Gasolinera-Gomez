@@ -1,0 +1,220 @@
+/* =========================================
+   GASOLINERA GÓMEZ
+   Hoja de estilos globales
+   ========================================= */
+
+/* 1. Variables globales */
+:root {
+    --color-primary: #18382D;
+    --color-primary-dark: #10271F;
+    --color-secondary: #D9A441;
+    --color-background: #F7F8F6;
+    --color-white: #FFFFFF;
+    --color-text: #252525;
+    --color-muted: #6B7280;
+
+    --font-main: Arial, Helvetica, sans-serif;
+
+    --container-width: 1200px;
+}
+
+/* 2. Reinicio de estilos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* 3. Contenedor principal */
+.container {
+    width: 90%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+/* 4. Encabezado */
+.header {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 18px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--color-secondary);
+}
+
+/* 5. Navegación */
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-list a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+    color: var(--color-secondary);
+}
+
+/* 6. Botones */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--color-secondary);
+    color: var(--color-primary-dark);
+}
+
+.btn-primary:hover {
+    background-color: #C18C2D;
+}
+
+.btn-outline {
+    border: 2px solid var(--color-white);
+    color: var(--color-white);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-white);
+    color: var(--color-primary);
+}
+
+/* 7. Secciones generales */
+.section {
+    padding: 70px 0;
+}
+
+.section-title {
+    color: var(--color-primary);
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    color: var(--color-muted);
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+/* 8. Portada principal */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    color: var(--color-white);
+
+    background:
+        linear-gradient(
+            rgba(16, 39, 31, 0.80),
+            rgba(16, 39, 31, 0.80)
+        ),
+        url("../assets/images/gasolinera.JPEG");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--color-secondary);
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* 9. Tarjetas */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background-color: var(--color-white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--color-muted);
+}
+
+/* 10. Pie de página */
+.footer {
+    background-color: var(--color-primary-dark);
+    color: var(--color-white);
+    padding: 35px 0;
+    text-align: center;
+}
+
+.footer p {
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: var(--color-secondary);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

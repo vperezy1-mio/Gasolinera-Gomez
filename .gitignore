@@ -1,0 +1,16 @@
+
+# Archivos temporales de Windows
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Archivos de respaldo
+*~
